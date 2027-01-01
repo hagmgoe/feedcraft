@@ -163,3 +163,5 @@ git push origin v0.6.0
 ```
 
 Der Workflow `.github/workflows/release.yml` baut daraufhin die installierbare ZIP-Datei und hängt sie an das GitHub-Release.
+
+Erstellt durch perplexity und promotet by hagmgoe
